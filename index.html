@@ -3,11 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Three.js Learning</title>
+    <title>Three.js World - Drive Around!</title>
     <link rel="stylesheet" href="/src/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <canvas id="webgl-canvas"></canvas>
+    <canvas id="webgl-canvas" tabindex="0"></canvas>
+    
+    <div id="loading-screen">
+      <div class="loader">
+        <h1>Loading World...</h1>
+        <div class="progress-bar"><div class="progress-fill"></div></div>
+      </div>
+    </div>
+
+    <div id="instructions">
+      <h1>🚗 Drive Around!</h1>
+      <p>Use <strong>WASD</strong> or <strong>Arrow Keys</strong> to drive</p>
+      <p><strong>SHIFT</strong> = Boost &nbsp; <strong>SPACE</strong> = Brake</p>
+      <p>Click to start</p>
+    </div>
+
+    <div id="ui-overlay">
+      <div id="speed-meter">
+        <span id="speed-value">0</span> km/h
+      </div>
+      <div id="boost-bar">
+        <div id="boost-fill"></div>
+      </div>
+    </div>
+
+    <div id="touch-controls">
+      <div id="touch-left">
+        <button id="btn-up" class="ctrl-btn">W</button>
+        <div class="ctrl-row">
+          <button id="btn-left" class="ctrl-btn">A</button>
+          <button id="btn-down" class="ctrl-btn">S</button>
+          <button id="btn-right" class="ctrl-btn">D</button>
+        </div>
+      </div>
+      <div id="touch-right">
+        <button id="btn-boost" class="ctrl-btn boost">BOOST</button>
+        <button id="btn-brake" class="ctrl-btn brake">BRAKE</button>
+      </div>
+    </div>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

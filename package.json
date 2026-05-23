@@ -25,6 +25,7 @@
   },
   "homepage": "https://github.com/nulhacking/three-js-learning#readme",
   "dependencies": {
+    "cannon-es": "^0.20.0",
     "three": "^0.184.0"
   },
   "devDependencies": {
