@@ -15,6 +15,10 @@ const loadInterval = setInterval(() => {
     clearInterval(loadInterval);
     setTimeout(() => {
       loadingScreen.classList.add("hidden");
+      // Auto-start after loading screen disappears
+      setTimeout(() => {
+        startGame();
+      }, 2000);
     }, 300);
   }
   progressFill.style.width = progress + "%";
@@ -32,7 +36,3 @@ document.addEventListener("keydown", () => {
     startGame();
   }
 });
-
-setTimeout(() => {
-  startGame();
-}, 2000);
